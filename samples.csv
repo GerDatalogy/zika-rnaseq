@@ -1,0 +1,9 @@
+sample,run,condition,layout,machine
+Mock1-1,SRR3191542,mock,paired,MiSeq
+Mock2-1,SRR3191543,mock,paired,MiSeq
+ZIKV1-1,SRR3191544,zika,paired,MiSeq
+ZIKV2-1,SRR3191545,zika,paired,MiSeq
+Mock1-2,SRR3194428,mock,single,NextSeq
+Mock2-2,SRR3194429,mock,single,NextSeq
+ZIKV1-2,SRR3194430,zika,single,NextSeq
+ZIKV2-2,SRR3194431,zika,single,NextSeq

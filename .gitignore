@@ -1,0 +1,17 @@
+reads/
+bam/
+refs/
+logs/
+*.bam
+*.bai
+*.fastq
+*.fastq.gz
+*.fa
+*.fa.gz
+*.fasta
+*.fasta.gz
+*.ht2
+.DS_Store
+# pixi environments
+.pixi/*
+!.pixi/config.toml
